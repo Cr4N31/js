@@ -1,0 +1,54 @@
+body{
+    background-color: beige;
+}
+.counter-app{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    background-color: brown;
+    padding:  100px;
+}
+
+.counter-app h1{
+     color: beige;
+     font-size: 50px;
+     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+     animation: pulse 3s infinite alternate;
+}
+
+@keyframes pulse {
+    0%{
+        transform: scale(1);
+        color: beige;
+    }
+
+    50%{
+        transform: scale(1.5);
+        color: rgb(255, 255, 30);
+    }
+
+    100%{
+        transform: scale(1);
+        color: beige;
+    }
+}
+
+button{
+    width: 100px;
+    font-size: 20px;
+    border: none;
+    background-color: beige;
+    border-radius: 50px;
+    padding: 10px;
+    color: brown;
+    transition: all 0.3s ease;
+
+}
+
+button:hover{
+    color: beige;
+    background-color: brown;
+    border: beige solid 2px;
+}
