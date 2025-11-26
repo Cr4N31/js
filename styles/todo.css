@@ -1,0 +1,84 @@
+body{
+    padding: 0 0;
+    margin: none;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(255, 255, 125);
+}
+
+.input-div{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.input-div h1{
+    color: rgb(196, 196, 47);
+    font-size:50px
+}
+
+.input-div input {
+    width: 50vh;
+    height: 5vh;
+    margin-bottom: 5px;
+    padding: 0 12px;
+    border: none;
+    border-radius: 6px;                /* smoother shape */
+    background-color: rgb(189, 189, 70);
+    
+    color: black;
+    font-size: 15px;
+
+    transition: all 0.25s ease;        /* smoother animation */
+}
+
+.input-div input:focus {
+    outline: none;
+    box-shadow: 0 0 8px rgba(255, 255, 255, 0.6); 
+    background-color: rgb(200, 200, 80); /* slight brighten on focus */
+}
+
+.input-div input::placeholder {
+    color: rgba(255, 255, 255, 0.85);
+    opacity: 1;
+}
+
+.input-div button{
+    background-color: rgb(207, 143, 143);
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 50px;
+}
+
+.output-div{
+    display: flex;
+    flex-direction: column;
+    margin-top: 50px;
+}
+
+.output-div h2{
+    text-align: center;
+    color: rgb(196, 196, 47);
+}
+
+.output-div ul li{
+    list-style: none;
+    font-size: 17px;
+    font-weight: 500;
+}
+
+.output{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.output-div button{
+    color: white;
+    background-color: red;
+    margin-left: 10px;
+    border: none;
+    padding: 5px;
+}

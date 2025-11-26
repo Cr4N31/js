@@ -18,6 +18,7 @@ button.addEventListener("click" , () => {
     saveColor(newColor);
 })
 
+
 function saveColor(color) {
     localStorage.setItem("bgColor", color);
 }

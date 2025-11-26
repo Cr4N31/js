@@ -34,3 +34,10 @@ reset.addEventListener("click", () => {
     updateDisplay();
 })
 
+
+function add(a, b) {
+  return a + b;
+}
+
+
+
